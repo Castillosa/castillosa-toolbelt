@@ -9,7 +9,7 @@
 | Herramienta | Descripción | Estado |
 |-------------|-------------|--------|
 | [Pencil Dev](https://pencil.dev) | Herramienta de design/prototipado | Por explorar |
-| [AutoResearch](https://autoresearch.ai) | Investigación automatizada con IA | Por explorar |
+| [AutoResearch](https://github.com/karpathy/autoresearch) | Investigación automatizada con IA | Por explorar |
 
 ---
 
